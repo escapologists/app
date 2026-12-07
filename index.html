@@ -567,20 +567,25 @@
             <select id="eni-4" class="digit-selector"></select>
         </div>
         
-        <!-- Bouton DECODER en vert -->
-        <button style="background: #27ae60;" onclick="runEnigme()">DECODER</button>
-        
         <button id="btn-get-hint" onclick="getHint()" style="background:#f39c12; font-size:0.9rem;">BESOIN D'UN INDICE ?</button>
         
         <div id="res-code-final" class="result-box">DECODEUR PRET</div>
         
-        <!-- Ligne des boutons de navigation du bas -->
+        <!-- Conteneur des boutons du bas (côte à côte) -->
         <div style="display: flex; flex-direction: column; gap: 10px; width: 100%; margin-top: auto;">
-            <button class="secondary" style="width: 100%; margin: 0;" onclick="show('screen-menu')">RETOUR</button>
+            
+            <!-- Ligne du haut : RETOUR et DÉCODER côte à côte -->
+            <div style="display: flex; gap: 10px; width: 100%;">
+                <button style="flex: 1; margin: 0;" class="secondary" onclick="show('screen-menu')">RETOUR</button>
+                <button style="flex: 1; margin: 0; background: #27ae60;" onclick="runEnigme()">DÉCODER</button>
+            </div>
+            
+            <!-- Ligne du bas : ACTION PERSONNAGE en orange foncé sur toute la largeur -->
             <button style="background: #d35400; width: 100%; display: flex; align-items: center; justify-content: center; gap: 10px; margin: 0;" onclick="show('screen-action-perso')">
                 <span style="font-size: 1.3em; font-weight: bold; line-height: 1; transform: scaleX(-1);">➔</span>
                 <span>ACTION PERSONNAGE</span>
             </button>
+            
         </div>
     </div>
 
