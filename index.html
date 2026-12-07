@@ -884,11 +884,9 @@ function onActionChange() {
             container.style.display = "flex";
         } else {
             container.style.display = "none";
-            
-            // 👉 Réinitialisation automatique de l'Objet 2 à "AUCUN"
+            // Réinitialisation automatique de l'Objet 2 à "AUCUN"
             selectedItemIndex = 0;
             selectedItemName = "AUCUN";
-            
             // Met à jour le texte affiché sur le bouton de l'Objet 2
             const btnItemSpan = document.querySelector('#btn-select-item span');
             if (btnItemSpan) {
