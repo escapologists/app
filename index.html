@@ -556,12 +556,14 @@
 </button>
         </div>
     </div>
-
 <div id="screen-enigme" class="screen">
         <div class="mission-header"><h1>DECRYPTAGE</h1></div>
-    <label style="font-size: 1.15rem; display: block; margin-top: 15px; margin-bottom: 5px;">Choix de l'énigme</label>
-   
-        <div style="display:flex; gap:8px; margin-bottom:15px;">
+        
+        <!-- 👉 Label agrandi et espacé du haut -->
+        <label style="font-size: 1.15rem; display: block; margin-top: 15px; margin-bottom: 5px;">Choix de l'énigme</label>
+        
+        <select id="sel-eni" onchange="updateHintButton(event)"></select>
+        <div style="display:flex; gap:8px; margin-bottom:15px; margin-top: 10px;">
             <select id="eni-1" class="digit-selector"></select>
             <select id="eni-2" class="digit-selector"></select>
             <select id="eni-3" class="digit-selector"></select>
@@ -572,14 +574,21 @@
         
         <div id="res-code-final" class="result-box">DECODEUR PRET</div>
         
-        <!-- Conteneur des boutons du bas (côte à côte) -->
+        <!-- Conteneur des boutons du bas -->
         <div style="display: flex; flex-direction: column; gap: 10px; width: 100%; margin-top: auto;">
             
-            <!-- Ligne du haut : RETOUR et DÉCODER côte à côte -->
             <div style="display: flex; gap: 10px; width: 100%;">
                 <button style="flex: 1; margin: 0;" class="secondary" onclick="show('screen-menu')">RETOUR</button>
                 <button style="flex: 1; margin: 0; background: #27ae60;" onclick="runEnigme()">DÉCODER</button>
             </div>
+            
+            <button style="background: #d35400; width: 100%; display: flex; align-items: center; justify-content: center; gap: 10px; margin: 0;" onclick="show('screen-action-perso')">
+                <span style="font-size: 1.3em; font-weight: bold; line-height: 1; transform: scaleX(-1);">➔</span>
+                <span>ACTION PERSONNAGE</span>
+            </button>
+            
+        </div>
+    </div>
             
             <!-- Ligne du bas : ACTION PERSONNAGE en orange foncé sur toute la largeur -->
             <button style="background: #d35400; width: 100%; display: flex; align-items: center; justify-content: center; gap: 10px; margin: 0;" onclick="show('screen-action-perso')">
