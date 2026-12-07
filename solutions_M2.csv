@@ -38,7 +38,7 @@
 1739;;;Ridicule.
 1740;;;Des armes de lancer pour les ninja !
 1746;;;Le système est bloqué. Il manque quelque chose pour dériver la sécurité.
-1750;;;La porte est verrouillée par un code, un tableau au dessus. Prenez l'enigme 10
+1750;;;Sur la porte, il y a un coffret fermée à clef avec, à l'interieur, un digicode.
 2134;;;La porte n'est pas forçable.
 2135;;;rien à faire de particulier.
 2136;;;Ce n'est pas réalisable.
@@ -63,8 +63,8 @@
 2912;;;La grille s'enlève facilement. Jetez l'objet 2 et prenez l'objet 23.
 2913;;;Une bouche d'aération avec une grille mal fixée.
 2914;;;rien à faire de particulier.
-2916;;;La porte est verouillée par un digicode à l'interieur d'un coffret fermé.
-2918;;;La porte est verouillée par un digicode à l'interieur d'un coffret fermé.
+2916;;;Sur la porte, il y a un coffret fermée à clef avec, à l'interieur, un digicode.
+2918;;;Sur la porte, il y a un coffret fermée à clef avec, à l'interieur, un digicode.
 3128;;;La grille s'enlève facilement. Jetez l'objet 2 et prenez l'objet 19.
 3129;;;C'est un objet avec un manche en bois vissé et une spatule métallique.
 3213;;;Un cable est récurérable. Jetez l'objet 6 et prenez l'objet 5.
@@ -176,7 +176,7 @@
 4632;;;La fumée de combustion de l'essence permet de voir les faisceaux lasers mais reste infranchissable pour la plus part des gens.
 4635;;;Une porte est verrouillée par un digicode. Un tableau est au dessus, prenez l'énigme 9
 4637;;;Une porte est verrouillée par un digicode. Un tableau est au dessus, prenez l'énigme 7
-4639;;;La porte est verouillée par un digicode à l'interieur d'un coffret fermé.
+4639;;;Sur la porte, il y a un coffret fermée à clef avec, à l'interieur, un digicode.
 4650;;;On ne peut rien faire sur ces faisceaux lasers
 4651;;;Une porte est verrouillée par un digicode. Un tableau est au dessus, prenez l'énigme 9
 4652;;;Une porte est verrouillée par un digicode. Un tableau est au dessus, prenez l'énigme 7
@@ -238,7 +238,7 @@
 5742;;;Une porte de coffre bien lourde…
 5746;;;Une porte est verrouillée par un digicode. Un tableau est au dessus, prenez l'énigme 6
 5748;S;Pirater;Stacy, soignée, peut pirater le serveur. Arretez l'alerte. Lisez le chapitre 2.4
-5749;;;La porte est verouillée par un digicode à l'interieur d'un coffret fermé.
+5749;;;Sur la porte, il y a un coffret fermée à clef avec, à l'interieur, un digicode.
 5760;;;Une porte est verrouillée par un digicode. Un tableau est au dessus, prenez l'énigme 8
 5761;;;En abaissant la manette, les lasers sont coupés. Enlevez le Token 03.
 5762;;;La porte est verrouillée electriquement.
