@@ -547,17 +547,17 @@
             <!-- Ligne du haut : RETOUR et TRANSMETTRE côte à côte -->
             <div style="display: flex; gap: 10px; width: 100%;">
                 <button style="flex: 1; margin: 0;" class="secondary" onclick="show('screen-menu')">RETOUR</button>
-                <button style="flex: 1; margin: 0; background: #f39c12;" onclick="runActionPerso()">TRANSMETTRE</button>
+                <button style="flex: 1; margin: 0; background: #27ae60;" onclick="runActionPerso()">TRANSMETTRE</button>
             </div>
             <!-- Ligne du bas : MACHINE À DÉCODER en dessous, sur toute la largeur -->
-           <button style="width: 100%; margin: 0; background: #27ae60; display: flex; align-items: center; justify-content: center; gap: 10px;" onclick="show('screen-enigme')">
+           <button style="width: 100%; margin: 0; background: #f39c12; display: flex; align-items: center; justify-content: center; gap: 10px;" onclick="show('screen-enigme')">
     <span style="font-size: 1.3em; font-weight: bold; line-height: 1;">➔</span>
                <span>MACHINE À DÉCODER</span>
 </button>
         </div>
     </div>
 
-    <div id="screen-enigme" class="screen">
+<div id="screen-enigme" class="screen">
         <div class="mission-header"><h1>DECRYPTAGE</h1></div>
         <label>Choix Enigme</label><select id="sel-eni" onchange="updateHintButton(event)"></select>
         <div style="display:flex; gap:8px; margin-bottom:15px;">
@@ -566,18 +566,23 @@
             <select id="eni-3" class="digit-selector"></select>
             <select id="eni-4" class="digit-selector"></select>
         </div>
-        <button onclick="runEnigme()">DECODER</button>
+        
+        <!-- Bouton DECODER en vert -->
+        <button style="background: #27ae60;" onclick="runEnigme()">DECODER</button>
+        
         <button id="btn-get-hint" onclick="getHint()" style="background:#f39c12; font-size:0.9rem;">BESOIN D'UN INDICE ?</button>
         
         <div id="res-code-final" class="result-box">DECODEUR PRET</div>
         
-        <button class="secondary" onclick="show('screen-menu')">RETOUR</button>
-        <button style="background: #27ae60; margin-top: 10px; width: 100%; display: flex; align-items: center; justify-content: center; gap: 10px;" onclick="show('screen-action-perso')">
-    <span style="font-size: 1.3em; font-weight: bold; line-height: 1; transform: scaleX(-1);">➔</span>
-    <span>ACTION PERSONNAGE</span>
-</button>
+        <!-- Ligne des boutons de navigation du bas -->
+        <div style="display: flex; flex-direction: column; gap: 10px; width: 100%; margin-top: auto;">
+            <button class="secondary" style="width: 100%; margin: 0;" onclick="show('screen-menu')">RETOUR</button>
+            <button style="background: #27ae60; width: 100%; display: flex; align-items: center; justify-content: center; gap: 10px; margin: 0;" onclick="show('screen-action-perso')">
+                <span style="font-size: 1.3em; font-weight: bold; line-height: 1; transform: scaleX(-1);">➔</span>
+                <span>ACTION PERSONNAGE</span>
+            </button>
+        </div>
     </div>
-</div>
 
 <audio id="alarm-sound" src="alarm.wav"></audio>
 
