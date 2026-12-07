@@ -870,7 +870,7 @@ function updateAgentVisuals() {
         }
     }
 
-    function onActionChange() { 
+function onActionChange() { 
         // Efface systématiquement le texte dans la case de résultat à chaque changement d'action
         document.getElementById('res-perso').innerHTML = "En attente...";
 
@@ -884,6 +884,16 @@ function updateAgentVisuals() {
             container.style.display = "flex";
         } else {
             container.style.display = "none";
+            
+            // 👉 Réinitialisation automatique de l'Objet 2 à "AUCUN"
+            selectedItemIndex = 0;
+            selectedItemName = "AUCUN";
+            
+            // Met à jour le texte affiché sur le bouton de l'Objet 2
+            const btnItemSpan = document.querySelector('#btn-select-item span');
+            if (btnItemSpan) {
+                btnItemSpan.innerText = "AUCUN";
+            }
         }
     }
     
