@@ -339,63 +339,51 @@
 6796;;;ça ne fonctionne pas...
 6937;;;Cette porte est complètement verrouillée !
 7368;S;Dynamiter;Stacy fait sauter le verrou du coffre. Jetez l'objet 32 et enlevez la porte 15. Lisez le chapitre 2.3
-7553;;;La porte est verrouillée par un système électronique mais il y a une petite fente sur le coté…
-7554;;;La porte est verrouillée par un système électronique mais il y a une petite fente sur le coté…
-7555;;;La porte est verrouillée par un système électronique mais il y a une petite fente sur le coté…
-7556;;;La porte est verrouillée par un système électronique mais il y a une petite fente sur le coté…
-7557;;;La porte est verrouillée par un système électronique mais il y a une petite fente sur le coté…
-7558;;;Pas efficace..
-7559;;;Pas efficace..
-7560;;;Pas efficace..
-7561;;;Pas efficace..
-7562;;;Pas efficace..
-7563;;;Pas efficace..
+7553;;;La porte est verrouillée par un système électronique mais il y a un port USB sur le coté…
+7554;;;La porte est verrouillée par un système électronique mais il y a un port USB sur le coté…
+7555;;;La porte est verrouillée par un système électronique mais il y a un port USB sur le coté…
+7556;;;La porte est verrouillée par un système électronique mais il y a un port USB sur le coté…
+7557;;;La porte est verrouillée par un système électronique mais il y a un port USB sur le coté…
+7558;;;Pas efficace...
+7559;;;Pas efficace...
+7560;;;Pas efficace...
+7561;;;Pas efficace...
+7562;;;Pas efficace...
+7563;;;Pas efficace...
 7571;;;Pas d'interface pour hacker le système...
-7573;;;inefficace
-7574;;;inefficace
-7575;;;inefficace
-7576;;;inefficace
-7577;;;inefficace
-7578;;;inefficace
-7579;;;inefficace
-7580;;;inefficace
-7581;;;inefficace
-7582;;;inefficace
-7583;;;inefficace
-7584;;;inefficace
-7585;;;inefficace
-7586;;;inefficace
-7587;;;inefficace
-7588;;;inefficace
-7589;;;inefficace
-7590;;;inefficace
-7591;;;inefficace
-7592;;;inefficace
-7593;;;inefficace
-7594;;;inefficace
-7595;;;inefficace
-7596;;;inefficace
-7597;;;inefficace
-7598;;;inefficace
-7599;;;inefficace
-7600;;;inefficace
-7601;;;inefficace
-7602;;;inefficace
+7573;;;inefficace.
+7574;;;inefficace.
+7575;;;inefficace.
+7576;;;inefficace.
+7577;;;inefficace.
+7578;;;inefficace.
+7579;;;inefficace.
+7580;;;inefficace.
+7581;;;inefficace.
+7582;;;inefficace.
+7583;;;inefficace.
+7584;;;inefficace.
+7585;;;inefficace.
+7586;;;inefficace.
+7587;;;inefficace.
+7588;;;inefficace.
+7589;;;inefficace.
+7590;;;inefficace.
+7591;;;inefficace.
+7592;;;inefficace.
+7593;;;inefficace.
+7594;;;inefficace.
+7595;;;inefficace.
+7596;;;inefficace.
+7597;;;inefficace.
+7598;;;inefficace.
+7599;;;inefficace.
+7600;;;inefficace.
+7601;;;inefficace.
+7602;;;inefficace.
 7603;S;Manipuler;La porte 21 s'ouvre (Enlevez la porte 21). Les personnages peuvent sortir. Lisez l'épilogue Mission 2.
 9990;;;La porte s'ouvre sur une petite pièce (sol 8). Il y a un uniquement une vieille tondeuse à gazon (objet 6). Jetez porte 12.
-9991;;;La porte s'ouvre sur un couloir inaccessible (poser le sol 9 et le Token 02, jetez la porte 14)
-9992;;;La porte s'ouvre sur une réserve (sol 8) avec les objets 3, 4 et 15  (Jetez la porte P18) 
+9991;;;La porte s'ouvre sur un couloir inaccessible (poser le sol 9 et le Token 02, jetez la porte 14).
+9992;;;La porte s'ouvre sur une réserve (sol 8) avec les objets 3, 4 et 15  (Jetez la porte P18).
 9993;;;La porte s'ouvre sur un placard (sol 8) avec les objets 1 et 7. Jetez la porte 32.
-9994;;;Enlevez la porte 17. Lisez le chapitre 2.7
-;;;
-;;;
-;;;
-;;;
-;;;
-;;;
-;;;
-;;;
-;;;
-;;;
-;;;
-;;;
+9994;;;Enlevez la porte 17. Lisez le chapitre 2.7.
