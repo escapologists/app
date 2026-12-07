@@ -55,9 +55,9 @@
 2536;;;Rien à manipuler.
 2537;;;c'est possible mais trop haut.
 2538;;;De l'essence ordinaire.
-2619;;;Une porte est verrouillée par un digicode. Un tableau est au dessus, prenez l'énigme 9
-2637;;;Une porte est verrouillée par un digicode. Un tableau est au dessus, prenez l'énigme 8
-2639;;;Une porte est verrouillée par un digicode. Un tableau est au dessus, prenez l'énigme 8
+2619;;;Une porte est verrouillée par un digicode. Un tableau est au dessus, prenez l'énigme 9.
+2637;;;Une porte est verrouillée par un digicode. Un tableau est au dessus, prenez l'énigme 8.
+2639;;;Une porte est verrouillée par un digicode. Un tableau est au dessus, prenez l'énigme 8.
 2643;J;Déverrouiller;Possible mais avec quoi ?
 2815;;;Avec quoi ?
 2912;;;La grille s'enlève facilement. Jetez l'objet 2 et prenez l'objet 23.
@@ -224,29 +224,29 @@
 5712;;;Une porte est verrouillée par un digicode. Un tableau est au dessus, prenez l'énigme 6
 5713;;;Une porte est verrouillée par un digicode. Un tableau est au dessus, prenez l'énigme 7
 5716;;;Il n'y a pas de serrure à forcer.
-5718;;;Aucune manipulation n'est efficace
-5726;;;Il s'agit d'un interrupteur à bascule
+5718;;;Aucune manipulation n'est efficace.
+5726;;;Il s'agit d'un interrupteur à bascule.
 5728;;;Un garde surveille l'entrée de la maison.
 5729;;;En abaissant la manette, les lasers sont coupés. Enlevez le Token 03.
 5730;;;Le sol est parcouru de plusieurs faisceaux  laser invisibles infranchissables.
-5736;;;Il s'agit d'un interrupteur à bascule
+5736;;;Il s'agit d'un interrupteur à bascule.
 5738;;;Un garde surveille l'entrée de la maison.
 5739;;;Une porte est verrouillée par un digicode. Un tableau est au dessus, prenez l'énigme 6
 5740;;;Le sol est parcouru de plusieurs faisceaux  laser invisibles infranchissables.
-5741;;;La porte est verrouillée electriquement
+5741;;;La porte est verrouillée electriquement.
 5742;;;Une porte de coffre bien lourde…
 5746;;;Une porte est verrouillée par un digicode. Un tableau est au dessus, prenez l'énigme 6
 5748;S;Pirater;Stacy, soignée, peut pirater le serveur. Arretez l'alerte. Lisez le chapitre 2.4
 5749;;;La porte est verouillée par un digicode à l'interieur d'un coffret fermé.
 5760;;;Une porte est verrouillée par un digicode. Un tableau est au dessus, prenez l'énigme 8
 5761;;;En abaissant la manette, les lasers sont coupés. Enlevez le Token 03.
-5762;;;La porte est verrouillée electriquement
+5762;;;La porte est verrouillée electriquement.
 5763;;;La porte est verouillée par un digicode à l'interieur d'un coffret fermé.
 5764;;;Une porte de coffre bien lourde…
 5768;;;Un garde surveille l'entrée de la maison. L'accès à la porte est impossible tant qu'il est là.
-5769;;;Aucune manipulation n'est efficace
-5780;;;La porte est verrouillée electriquement
-5786;;;Il s'agit d'un interrupteur à bascule
+5769;;;Aucune manipulation n'est efficace.
+5780;;;La porte est verrouillée electriquement.
+5786;;;Il s'agit d'un interrupteur à bascule.
 5789;;;Il y a des faisceaux lasers invisibles donc...impossible !
 5790;;;Un garde surveille l'entrée de la maison.
 5791;;;Un garde surveille l'entrée de la maison. L'accès à la porte est impossible tant qu'il est là.
@@ -257,49 +257,49 @@
 5798;;;La fumée de combustion de l'essence permet de voir les faisceaux lasers mais reste infranchissable pour la plupart des gens.
 5801;;;La fumée de combustion de l'essence permet de voir les faisceaux lasers mais reste infranchissable pour la plupart des gens.
 5802;;;La fumée de combustion de l'essence permet de voir les faisceaux lasers mais reste infranchissable pour la plupart des gens.
-5803;;;La présence du détecteur empêche d'atteindre la porte 17
-5804;;;La présence du détecteur empêche d'atteindre la porte 17
-5806;;;La présence du détecteur empêche d'atteindre la porte 17
-5807;;;La présence du détecteur empêche d'atteindre la porte 17
+5803;;;La présence du détecteur empêche d'atteindre la porte 17.
+5804;;;La présence du détecteur empêche d'atteindre la porte 17.
+5806;;;La présence du détecteur empêche d'atteindre la porte 17.
+5807;;;La présence du détecteur empêche d'atteindre la porte 17.
 5812;;;La porte est verrouillée par une simple serrure.
 5813;;;La porte est verrouillée par une simple serrure.
 5816;;;En poussant, la porte s'ouvre. Enlever la porte 20. Kim, Stacy et Murphy entrent dans la pièce 10.
-5817;;;Une porte est verrouillée par un digicode. Un tableau est au dessus, prenez l'énigme 8
-5819;;;Une porte de service d'ouverture facile de l'interieur
+5817;;;Une porte est verrouillée par un digicode. Un tableau est au dessus, prenez l'énigme 8.
+5819;;;Une porte de service d'ouverture facile de l'interieur.
 5820;;;En poussant, la porte s'ouvre. Enlever la porte 20. Kim, Stacy et Murphy entrent dans la pièce 10.
-5821;;;Trop éloigné et trop dangereux
-5821;;;Une porte est verrouillée par un digicode. Un tableau est au dessus, prenez l'énigme 8
-5823;;;Une porte de service d'ouverture facile de l'interieur
+5821;;;Trop éloigné et trop dangereux.
+5821;;;Une porte est verrouillée par un digicode. Un tableau est au dessus, prenez l'énigme 8.
+5823;;;Une porte de service d'ouverture facile de l'interieur.
 5824;;;Un garde surveille l'entrée de la maison.
-5830;;;La porte n'est pas forçable
-5834;;;On ne peut rien faire sur ces faisceaux lasers
-5836;;;Une porte de service d'ouverture facile de l'interieur
-5837;;;Une porte de service d'ouverture facile de l'interieur
-5839;;;Une porte de service d'ouverture facile de l'interieur
-5843;B;Assommer;Après avoir demandé pardon, Banks l'assomme. Enlever le garde, la carte 24 et le Token 01
+5830;;;La porte n'est pas forçable.
+5834;;;On ne peut rien faire sur ces faisceaux lasers.
+5836;;;Une porte de service d'ouverture facile de l'interieur.
+5837;;;Une porte de service d'ouverture facile de l'interieur.
+5839;;;Une porte de service d'ouverture facile de l'interieur.
+5843;B;Assommer;Après avoir demandé pardon, Banks l'assomme. Enlever le garde, la carte 24 et le Token 01.
 5846;;;Une porte de coffre bien lourde…
 5862;;;Il ne veut rien avouer...
 5862;;;On ne manipule pas un garde comme ça...
 5863;S;Dynamiter;Avec quoi ?
-5864;;;ridicule
+5864;;;ridicule.
 5870;;;Une porte de coffre bien lourde…
 5871;;;Le sol est parcouru de plusieurs faisceaux  laser invisibles infranchissables.
-5879;;;Il s'agit d'un interrupteur à bascule
-5918;;;ridicule
+5879;;;Il s'agit d'un interrupteur à bascule.
+5918;;;ridicule.
 5937;;;En mettant le feu à l'essence (Jetez les cartes 7 et 29), la fumée produite permet de voir les faisceaux lasers. Remplacez le Token 02 par le Token 03...
-5962;;;ridicule
-6082;;;Un garde vindicatif qui vient déjà de blessé quelqu'un
+5962;;;ridicule.
+6082;;;Un garde vindicatif qui vient déjà de blessé quelqu'un...
 6085;;;Lisez le chapitre 2.5
-6091;;;ridicule
+6091;;;ridicule...
 6092;;;Une porte est verrouillée par un digicode. Un tableau est au dessus, prenez l'énigme 6
 6093;;;Lancer quoi ?
-6095;;;Pas possible
-6097;;;Un garde vindicatif qui vient déjà de blessé quelqu'un
-6098;;;Un garde vindicatif qui vient déjà de blessé quelqu'un
-6102;;;Un garde vindicatif qui vient déjà de blessé quelqu'un
-6103;;;Un garde vindicatif qui vient déjà de blessé quelqu'un
-6128;;;Puéril comme action
-6129;K;Lancer;"Kim lance un Kunaï qui blesse le garde; il ne peut plus tirer mais reste un danger. Relancer 3mn d'alerte."
+6095;;;Pas possible.
+6097;;;Un garde vindicatif qui vient déjà de blessé quelqu'un...
+6098;;;Un garde vindicatif qui vient déjà de blessé quelqu'un...
+6102;;;Un garde vindicatif qui vient déjà de blessé quelqu'un...
+6103;;;Un garde vindicatif qui vient déjà de blessé quelqu'un...
+6128;;;Puéril comme action...
+6129;K;Lancer;"Kim lance un Kunaï qui blesse le garde; il ne peut plus tirer immédiatement mais reste un danger. Relancer 3mn d'alerte."
 6132;K;Lancer;Le kunaï détruit le détecteur. Enlevez l'objet 27 et le Token 04.
 6150;;;La porte est verouillée par un digicode à l'interieur d'un coffret fermé.
 6152;;;La fumée de combustion de l'essence permet de voir les faisceaux lasers mais reste infranchissable pour la plus part des gens.
@@ -309,31 +309,31 @@
 6172;;;Une pochette d'allumettes ou il est inscrit sur le rabat 'perdu les losers !'
 6174;;;Ce système est trop éloigné pour être manipulé.
 6178;;;Le détecteur est très sensible, ça ne marche pas.
-6180;;;Un détecteur de présence avec alarme. Impossible de passer
+6180;;;Un détecteur de présence avec alarme. Impossible de passer.
 6182;;;C'est un tableau électrique.
 6183;;;Des armes de lancer pour les ninja !
 6185;;;Des armes de lancer pour les ninja !
 6332;;;Ridicule.
 6343;;;Cette porte est complètement verrouillée !
 6344;;;Cette porte est complètement verrouillée !
-6345;;;pas possible
+6345;;;pas possible.
 6346;;;Cette porte est complètement verrouillée !
 6347;;;Cette porte est complètement verrouillée !
 6348;J;Déverrouiller;ça ne marche pas. Le verrouillage semble total !
 6349;;;Cette porte est complètement verrouillée !
 6350;;;Cette porte est complètement verrouillée !
-6376;;;Trop étroit pour elle
-6386;;;Trop visible pour faire quoique ce soit
-6410;;;Pas possible
-6442;;;Pas possible
-6506;;;Pas possible
-6567;;;Pas possible
+6376;;;Trop étroit pour elle.
+6386;;;Trop visible pour faire quoique ce soit...
+6410;;;Pas possible.
+6442;;;Pas possible.
+6506;;;Pas possible.
+6567;;;Pas possible.
 6569;;;Cette porte est complètement verrouillée !
 6570;;;Cette porte est complètement verrouillée !
 6571;;;Cette porte est complètement verrouillée !
 6572;;;Cette porte est complètement verrouillée !
-6612;;;Pas possible
-6632;;;Pas possible
+6612;;;Pas possible.
+6632;;;Pas possible.
 6646;;;Banks arrive à faire monter Kim jusqu'au conduit ou elle se faufile. Lisez chapitre 2.6
 6717;B;Manipuler;Banks arrive à faire monter Kim jusqu'au conduit ou elle se faufile. Lisez chapitre 2.6
 6796;;;ça ne fonctionne pas...
@@ -381,9 +381,9 @@
 7600;;;inefficace.
 7601;;;inefficace.
 7602;;;inefficace.
-7603;S;Manipuler;La porte 21 s'ouvre (Enlevez la porte 21). Les personnages peuvent sortir. Lisez l'épilogue Mission 2.
-9990;;;La porte s'ouvre sur une petite pièce (sol 8). Il y a un uniquement une vieille tondeuse à gazon (objet 6). Jetez porte 12.
-9991;;;La porte s'ouvre sur un couloir inaccessible (poser le sol 9 et le Token 02, jetez la porte 14).
-9992;;;La porte s'ouvre sur une réserve (sol 8) avec les objets 3, 4 et 15  (Jetez la porte P18).
+7603;S;Manipuler;La porte 21 s'ouvre (Enlevez la porte 21). Les personnages peuvent sortir. Lisez l'épilogue de la Mission 2.
+9990;;;La porte s'ouvre sur une petite pièce (sol 8). Il y a un uniquement une vieille tondeuse à gazon (prenez l'objet 6). Jetez porte 12.
+9991;;;La porte s'ouvre sur un couloir inaccessible. Posez le sol 9 et le Token 02, jetez la porte 14.
+9992;;;La porte s'ouvre sur une réserve (sol 8) avec les objets 3, 4 et 15. Jetez la porte P18.
 9993;;;La porte s'ouvre sur un placard (sol 8) avec les objets 1 et 7. Jetez la porte 32.
 9994;;;Enlevez la porte 17. Lisez le chapitre 2.7.
